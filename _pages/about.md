@@ -17,8 +17,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently an algorithm engineer at Bytedance Seed team, working on full-duplex speech interaction.
-I reveived my Ph.D. degree from College of Computing and Data Science, Nanyang Technological University. 
+I am currently an algorithm engineer at Bytedance Seed team, working on full-duplex speech interaction. Our work [Seeduplex](https://seed.bytedance.com/en/seeduplex) is the **first** Native Full-Duplex Speech LLM. Welcome to experience!
+
+Prior to joining Bytedance, I reveived my Ph.D. degree from College of Computing and Data Science, Nanyang Technological University. 
 Prior to that, I received my B.Eng. degree from University of Science and Technology of China in 2020.
 
 My research topics include:
@@ -53,6 +54,18 @@ My research topics include:
 * B.Eng. in Automation. GPA: 3.76/4.3 (Rank: Top 5%)&nbsp; [[Transcript]](https://yuchen005.github.io/files/transcript_en_zh.pdf)
 
 # 📝 Publications 
+
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">Interspeech 2025</span> [An Investigation on the Potential of KAN in Speech Enhancement](https://www.isca-archive.org/interspeech_2025/parvathala25c_interspeech.pdf), Haoyang Li, **<u>Yuchen Hu</u>**, Chen Chen, Eng Siong Chng
+
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ICASSP 2026</span> [Aligning Generative Speech Enhancement with Perceptual Feedback](https://arxiv.org/pdf/2507.09929), Haoyang Li, Nana Hou, **<u>Yuchen Hu</u>**, Jixun Yao, Sabato Marco Siniscalchi, Xuyi Zhuang, Deheng Ye, Wei Yang, Eng Siong Chng
+
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">APSIPA 2025</span> [Improving Code-Switching Speech Recognition with TTS Data Augmentation](https://arxiv.org/pdf/2601.00935), Yue Heng Yeo,  **<u>Yuchen Hu</u>**, Shreyas Gopal, Yizhou Peng, Hexin Liu, Eng Siong Chng
+
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ACL 2025</span> [AnalyticKWS: towards exemplar-free analytic class incremental learning for small-footprint keyword spotting](https://aclanthology.org/2025.findings-acl.728.pdf), Yang Xiao, Tianyi Peng, Das Rohan Kumar, **<u>Yuchen Hu</u>**, Huiping Zhuang
+
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">Preprint</span> [Aligning generative speech enhancement with human preferences via direct preference optimization](https://arxiv.org/pdf/2511.01299), Haoyang Li, Nana Hou, **<u>Yuchen Hu</u>**, Jixun Yao, Sabato Marco Siniscalchi, Eng Siong Chng
+
+- <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">Preprint</span> [Towards General Auditory Intelligence: Large Multimodal Models for Machine Listening and Speaking](https://arxiv.org/pdf/2511.01299), Siyin Wang, Zengrui Jin, Changli Tang, Qiujia Li, Bo Li, Chen Chen, **<u>Yuchen Hu</u>**, Wenyi Yu, Yixuan Li, Jimin Zhuang, et al.
 
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ICLR 2025</span> [Audio Large Language Models Can Be Descriptive Speech Quality Evaluators](https://www.arxiv.org/pdf/2501.17202), Chen Chen, **<u>Yuchen Hu</u>**, Siyin Wang, Helin Wang, Zhehuai Chen, Chao Zhang, Chao-Han Huck Yang, Eng Siong Chng.
 
