@@ -17,21 +17,36 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a final-year Ph.D. student at School of Computer Science and Engineering, Nanyang Technological University, supervised by Prof. [Eng Siong Chng](https://scholar.google.com/citations?hl=en&user=FJodrCcAAAAJ). 
-Prior to this, I received my B.Eng. degree from University of Science and Technology of China in 2020.
+I am currently an algorithm engineer at Bytedance Seed team, working on full-duplex speech interaction.
+I reveived my Ph.D. degree from College of Computing and Data Science, Nanyang Technological University. 
+Prior to that, I received my B.Eng. degree from University of Science and Technology of China in 2020.
 
-My research topics are:
+My research topics include:
 
-- **Speech LLMs:** &thinsp;Full-duplex Speech Dialog Systems, Text-to-Speech Synthesis (RLHF, Streaming), Generative Seq2seq Learning;
+- **Speech LLMs:** &thinsp;Full-duplex Speech Interaction, Text-to-Speech Synthesis (RL, Streaming), Generative Seq2seq Learning;
 
 - **Speech Processing:** &thinsp;Speech Recognition&thinsp;/&thinsp;Translation&thinsp;/&thinsp;Enhancement, Efficient Adaptation of Foundation Models;
 
 - **Multimodal:** &thinsp;Video-to-Audio Generation, Audio-Visual Understanding;
 
+# 💻 Work & Internships
+
+**Bytedance Seed Team**, *07/2025 - present*
+* Full-time algorithm engineer.
+* Work on full-duplex speech interaction.
+
+**Tencent AI Lab**, *02/2024 - 09/2024*
+* Research intern.
+* Work on video-to-audio generation.
+
+**Iflytek AI Research &amp; USTC NEL-SLIP**, *05/2020 - 07/2021*
+* Research intern.
+* Work on end-to-end ASR and speech translation.
+
 # 📖 Education
 **Nanyang Technological University (NTU)**,&nbsp; *08/2021 - 06/2025*
 
-* Ph.D. in Computer Science. Supervisor: Eng Siong Chng.
+* Ph.D. in Computer Science. Supervisor: [Eng Siong Chng](https://scholar.google.com/citations?hl=en&user=FJodrCcAAAAJ).
 
 **University of Science and Technology of China (USTC)**,&nbsp; *09/2016 - 06/2020*
 
@@ -109,13 +124,6 @@ My research topics are:
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">ICASSP 2022</span>  [Self-Critical Sequence Training for Automatic Speech Recognition](https://arxiv.org/pdf/2204.06260), Chen Chen, **<u>Yuchen Hu</u>**, Nana Hou, Xiaofeng Qi, Heqing Zou, Eng Siong Chng.
 
 - <span style="display:inline-block; background-color:#00369F; color:#fff; padding:0px 7px; margin-right:5px; font-size:13px;">IWSLT 2021</span>  [The USTC-NELSLIP Systems for Simultaneous Speech Translation Task at IWSLT 2021](https://aclanthology.org/2021.iwslt-1.2.pdf), Dan Liu, Mengge Du, Xiaoxi Li, **<u>Yuchen Hu</u>**, Lirong Dai.
-
-
-# 💻 Internships & Collabration
-
-**Iflytek AI Research &amp; USTC NEL-SLIP**, *05/2020 - 07/2021*
-* Research intern. Supervisor: Lirong Dai.
-* Work on end-to-end ASR and speech translation.
 
 
 # 🧑‍🔬 Services
