@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently an algorithm engineer at Bytedance Seed team, working on full-duplex speech interaction. Our work [Seeduplex](https://seed.bytedance.com/en/seeduplex) is the **first** Native Full-Duplex Speech LLM. Welcome to experience!
+I am currently an algorithm engineer at Bytedance Seed, working on full-duplex speech interaction. Our work [Seeduplex](https://seed.bytedance.com/en/seeduplex) is one of the first Native Full-Duplex Speech LLM. Welcome to experience!
 
 Prior to joining Bytedance, I reveived my Ph.D. degree from College of Computing and Data Science, Nanyang Technological University. 
 Prior to that, I received my B.Eng. degree from University of Science and Technology of China in 2020.
@@ -32,7 +32,7 @@ My research topics include:
 
 # 💻 Work & Internships
 
-**Bytedance Seed Team**, *07/2025 - present*
+**Bytedance Seed**, *07/2025 - present*
 * Full-time algorithm engineer.
 * Work on full-duplex speech interaction.
 
